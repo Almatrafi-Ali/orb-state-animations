@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Xcode
+DerivedData/
+*.xcworkspace/xcuserdata/
+*.xcuserdatad/
+*.xcuserstate
+
+# Swift Package
+.build/
+Package.resolved
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Android / Gradle
+.gradle/
+local.properties
+**/build/
+
+# IDE
+.idea/
+.vscode/

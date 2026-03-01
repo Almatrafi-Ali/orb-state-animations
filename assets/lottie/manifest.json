@@ -1,0 +1,122 @@
+{
+  "version": "0.1.0",
+  "states": [
+    "pre-processing",
+    "idle",
+    "processing",
+    "success",
+    "failure"
+  ],
+  "orbs": [
+    {
+      "id": "nebula-pulse",
+      "displayName": "Nebula Pulse",
+      "states": {
+        "pre-processing": "orbs/nebula-pulse/pre-processing.lottie",
+        "idle": "orbs/nebula-pulse/idle.lottie",
+        "processing": "orbs/nebula-pulse/processing.lottie",
+        "success": "orbs/nebula-pulse/success.lottie",
+        "failure": "orbs/nebula-pulse/failure.lottie"
+      }
+    },
+    {
+      "id": "ion-ring",
+      "displayName": "Ion Ring",
+      "states": {
+        "pre-processing": "orbs/ion-ring/pre-processing.lottie",
+        "idle": "orbs/ion-ring/idle.lottie",
+        "processing": "orbs/ion-ring/processing.lottie",
+        "success": "orbs/ion-ring/success.lottie",
+        "failure": "orbs/ion-ring/failure.lottie"
+      }
+    },
+    {
+      "id": "twin-wave",
+      "displayName": "Twin Wave",
+      "states": {
+        "pre-processing": "orbs/twin-wave/pre-processing.lottie",
+        "idle": "orbs/twin-wave/idle.lottie",
+        "processing": "orbs/twin-wave/processing.lottie",
+        "success": "orbs/twin-wave/success.lottie",
+        "failure": "orbs/twin-wave/failure.lottie"
+      }
+    },
+    {
+      "id": "radial-beam",
+      "displayName": "Radial Beam",
+      "states": {
+        "pre-processing": "orbs/radial-beam/pre-processing.lottie",
+        "idle": "orbs/radial-beam/idle.lottie",
+        "processing": "orbs/radial-beam/processing.lottie",
+        "success": "orbs/radial-beam/success.lottie",
+        "failure": "orbs/radial-beam/failure.lottie"
+      }
+    },
+    {
+      "id": "pulse-grid",
+      "displayName": "Pulse Grid",
+      "states": {
+        "pre-processing": "orbs/pulse-grid/pre-processing.lottie",
+        "idle": "orbs/pulse-grid/idle.lottie",
+        "processing": "orbs/pulse-grid/processing.lottie",
+        "success": "orbs/pulse-grid/success.lottie",
+        "failure": "orbs/pulse-grid/failure.lottie"
+      }
+    },
+    {
+      "id": "radar-sweep",
+      "displayName": "Radar Sweep",
+      "states": {
+        "pre-processing": "orbs/radar-sweep/pre-processing.lottie",
+        "idle": "orbs/radar-sweep/idle.lottie",
+        "processing": "orbs/radar-sweep/processing.lottie",
+        "success": "orbs/radar-sweep/success.lottie",
+        "failure": "orbs/radar-sweep/failure.lottie"
+      }
+    },
+    {
+      "id": "crystal-shell",
+      "displayName": "Crystal Shell",
+      "states": {
+        "pre-processing": "orbs/crystal-shell/pre-processing.lottie",
+        "idle": "orbs/crystal-shell/idle.lottie",
+        "processing": "orbs/crystal-shell/processing.lottie",
+        "success": "orbs/crystal-shell/success.lottie",
+        "failure": "orbs/crystal-shell/failure.lottie"
+      }
+    },
+    {
+      "id": "helix-orbit",
+      "displayName": "Helix Orbit",
+      "states": {
+        "pre-processing": "orbs/helix-orbit/pre-processing.lottie",
+        "idle": "orbs/helix-orbit/idle.lottie",
+        "processing": "orbs/helix-orbit/processing.lottie",
+        "success": "orbs/helix-orbit/success.lottie",
+        "failure": "orbs/helix-orbit/failure.lottie"
+      }
+    },
+    {
+      "id": "solar-flare",
+      "displayName": "Solar Flare",
+      "states": {
+        "pre-processing": "orbs/solar-flare/pre-processing.lottie",
+        "idle": "orbs/solar-flare/idle.lottie",
+        "processing": "orbs/solar-flare/processing.lottie",
+        "success": "orbs/solar-flare/success.lottie",
+        "failure": "orbs/solar-flare/failure.lottie"
+      }
+    },
+    {
+      "id": "glitch-core",
+      "displayName": "Glitch Core",
+      "states": {
+        "pre-processing": "orbs/glitch-core/pre-processing.lottie",
+        "idle": "orbs/glitch-core/idle.lottie",
+        "processing": "orbs/glitch-core/processing.lottie",
+        "success": "orbs/glitch-core/success.lottie",
+        "failure": "orbs/glitch-core/failure.lottie"
+      }
+    }
+  ]
+}
